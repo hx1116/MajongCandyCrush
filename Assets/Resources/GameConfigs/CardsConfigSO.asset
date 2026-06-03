@@ -1,0 +1,253 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6f18a84f41f0d485cbaa75ad559291ee, type: 3}
+  m_Name: CardsConfigSO
+  m_EditorClassIdentifier: 
+  cardSkinList:
+  - colorID: 0
+    colorType: 8
+    colorValue: {r: 0.8490566, g: 0.33022624, b: 0.16420433, a: 0}
+    material: {fileID: 2100000, guid: 9a645d8d272a921428efe86af39fe712, type: 2}
+    surfaceSpr: {fileID: 21300000, guid: 58f359a9e5951624cbb69f4d4831903b, type: 3}
+    cardID: 1
+    cardType: 1
+  - colorID: 1
+    colorType: 1
+    colorValue: {r: 0.7735849, g: 0.11311854, b: 0.11311854, a: 1}
+    material: {fileID: 2100000, guid: 0fdcdb1b1a2448949ae5fa0bb7684a75, type: 2}
+    surfaceSpr: {fileID: 21300000, guid: 8a52687228f3941419b738916b04b304, type: 3}
+    cardID: 2
+    cardType: 1
+  - colorID: 2
+    colorType: 2
+    colorValue: {r: 0.2251691, g: 0.8679245, b: 0.3419259, a: 1}
+    material: {fileID: 2100000, guid: 6e2dc8bf455bc32469561e810e596c7b, type: 2}
+    surfaceSpr: {fileID: 21300000, guid: 00514bf033037d740892153c1a690005, type: 3}
+    cardID: 3
+    cardType: 1
+  - colorID: 3
+    colorType: 4
+    colorValue: {r: 0.1981132, g: 0.4338174, b: 0.7924528, a: 1}
+    material: {fileID: 2100000, guid: 7fe64a2f4c4ace64db26cb4a9edaebc8, type: 2}
+    surfaceSpr: {fileID: 21300000, guid: d67f4c1ef487f5f4b867baf08b8c025d, type: 3}
+    cardID: 4
+    cardType: 1
+  - colorID: 4
+    colorType: 8
+    colorValue: {r: 0.8113208, g: 0.7482431, b: 0.15690637, a: 1}
+    material: {fileID: 2100000, guid: 383035e0a63ea744f94bbaaff38cb535, type: 2}
+    surfaceSpr: {fileID: 21300000, guid: 43a6ff023ab2eb443b305d7c827ed34a, type: 3}
+    cardID: 5
+    cardType: 1
+  - colorID: 5
+    colorType: 16
+    colorValue: {r: 0.6981132, g: 0.08891065, b: 0.6919932, a: 1}
+    material: {fileID: 2100000, guid: fc3869e05a6acdb479142c8dddd9bcf4, type: 2}
+    surfaceSpr: {fileID: 21300000, guid: df7f6e5b6ce7b2949bd33679ec013808, type: 3}
+    cardID: 6
+    cardType: 1
+  - colorID: 6
+    colorType: 32
+    colorValue: {r: 0.12482201, g: 0.7550684, b: 0.8018868, a: 1}
+    material: {fileID: 2100000, guid: dd1e61001704ae742a56dbbc2d320e5a, type: 2}
+    surfaceSpr: {fileID: 21300000, guid: 333e72b9e84b2e647a109cd34ededb8c, type: 3}
+    cardID: 7
+    cardType: 1
+  - colorID: 7
+    colorType: 64
+    colorValue: {r: 1, g: 1, b: 1, a: 1}
+    material: {fileID: 2100000, guid: 0c17ad5d6e19ee742b4d411beb15d24f, type: 2}
+    surfaceSpr: {fileID: 21300000, guid: 877209c8feecf6d4f8dcb8babb3f3771, type: 3}
+    cardID: 8
+    cardType: 1
+  - colorID: 0
+    colorType: 128
+    colorValue: {r: 0, g: 0, b: 0, a: 1}
+    material: {fileID: 2100000, guid: ee97c1a8931101f4a9efd7d7bf21a3e8, type: 2}
+    surfaceSpr: {fileID: 21300000, guid: 1a0ebd3efb8d92b48963e14ce6556c36, type: 3}
+    cardID: 9
+    cardType: 1
+  - colorID: 8
+    colorType: 128
+    colorValue: {r: 0, g: 0, b: 0, a: 1}
+    material: {fileID: 2100000, guid: ee97c1a8931101f4a9efd7d7bf21a3e8, type: 2}
+    surfaceSpr: {fileID: 21300000, guid: 105444f9e281d0f408f2b00373538656, type: 3}
+    cardID: 11
+    cardType: 2
+  - colorID: 8
+    colorType: 128
+    colorValue: {r: 0, g: 0, b: 0, a: 1}
+    material: {fileID: 2100000, guid: ee97c1a8931101f4a9efd7d7bf21a3e8, type: 2}
+    surfaceSpr: {fileID: 21300000, guid: f3e2afcf783ffad49bc47681588d0695, type: 3}
+    cardID: 12
+    cardType: 2
+  - colorID: 8
+    colorType: 128
+    colorValue: {r: 0, g: 0, b: 0, a: 1}
+    material: {fileID: 2100000, guid: ee97c1a8931101f4a9efd7d7bf21a3e8, type: 2}
+    surfaceSpr: {fileID: 21300000, guid: b67887e2843b87c4ca898673908c1430, type: 3}
+    cardID: 13
+    cardType: 2
+  - colorID: 8
+    colorType: 128
+    colorValue: {r: 0, g: 0, b: 0, a: 1}
+    material: {fileID: 2100000, guid: ee97c1a8931101f4a9efd7d7bf21a3e8, type: 2}
+    surfaceSpr: {fileID: 21300000, guid: 66a1433cd884d6f4484b505e537261d9, type: 3}
+    cardID: 14
+    cardType: 2
+  - colorID: 8
+    colorType: 128
+    colorValue: {r: 0, g: 0, b: 0, a: 1}
+    material: {fileID: 2100000, guid: ee97c1a8931101f4a9efd7d7bf21a3e8, type: 2}
+    surfaceSpr: {fileID: 21300000, guid: 9ad0f9df6c6a7cc4184f20c216db3329, type: 3}
+    cardID: 15
+    cardType: 2
+  - colorID: 8
+    colorType: 128
+    colorValue: {r: 0, g: 0, b: 0, a: 1}
+    material: {fileID: 2100000, guid: ee97c1a8931101f4a9efd7d7bf21a3e8, type: 2}
+    surfaceSpr: {fileID: 21300000, guid: b032f85d81e36924aa96cdde9f74c22e, type: 3}
+    cardID: 16
+    cardType: 2
+  - colorID: 8
+    colorType: 128
+    colorValue: {r: 0, g: 0, b: 0, a: 1}
+    material: {fileID: 2100000, guid: ee97c1a8931101f4a9efd7d7bf21a3e8, type: 2}
+    surfaceSpr: {fileID: 21300000, guid: 2f224c22949bd7641b666ea0bff597a3, type: 3}
+    cardID: 17
+    cardType: 2
+  - colorID: 8
+    colorType: 128
+    colorValue: {r: 0, g: 0, b: 0, a: 1}
+    material: {fileID: 2100000, guid: ee97c1a8931101f4a9efd7d7bf21a3e8, type: 2}
+    surfaceSpr: {fileID: 21300000, guid: d76a4db5154a6284f91740d432930db1, type: 3}
+    cardID: 18
+    cardType: 2
+  - colorID: 8
+    colorType: 128
+    colorValue: {r: 0, g: 0, b: 0, a: 1}
+    material: {fileID: 2100000, guid: ee97c1a8931101f4a9efd7d7bf21a3e8, type: 2}
+    surfaceSpr: {fileID: 21300000, guid: 86c3e14cb52272e4d879b067ed28917d, type: 3}
+    cardID: 19
+    cardType: 2
+  - colorID: 8
+    colorType: 128
+    colorValue: {r: 0, g: 0, b: 0, a: 1}
+    material: {fileID: 2100000, guid: ee97c1a8931101f4a9efd7d7bf21a3e8, type: 2}
+    surfaceSpr: {fileID: 21300000, guid: bb241f85e9dbdf64d8a6a4ac82af45dd, type: 3}
+    cardID: 21
+    cardType: 3
+  - colorID: 8
+    colorType: 128
+    colorValue: {r: 0, g: 0, b: 0, a: 1}
+    material: {fileID: 2100000, guid: ee97c1a8931101f4a9efd7d7bf21a3e8, type: 2}
+    surfaceSpr: {fileID: 21300000, guid: a09afd5c530c7724792603d00ee0f18a, type: 3}
+    cardID: 22
+    cardType: 3
+  - colorID: 8
+    colorType: 128
+    colorValue: {r: 0, g: 0, b: 0, a: 1}
+    material: {fileID: 2100000, guid: ee97c1a8931101f4a9efd7d7bf21a3e8, type: 2}
+    surfaceSpr: {fileID: 21300000, guid: 93a354914ea40034c81d1b8310567fa0, type: 3}
+    cardID: 23
+    cardType: 3
+  - colorID: 8
+    colorType: 128
+    colorValue: {r: 0, g: 0, b: 0, a: 1}
+    material: {fileID: 2100000, guid: ee97c1a8931101f4a9efd7d7bf21a3e8, type: 2}
+    surfaceSpr: {fileID: 21300000, guid: 157226ce75ef06a47b0b919184cfc781, type: 3}
+    cardID: 24
+    cardType: 3
+  - colorID: 8
+    colorType: 128
+    colorValue: {r: 0, g: 0, b: 0, a: 1}
+    material: {fileID: 2100000, guid: ee97c1a8931101f4a9efd7d7bf21a3e8, type: 2}
+    surfaceSpr: {fileID: 21300000, guid: 9f7e7a18d9cb8d94183227e6b135d342, type: 3}
+    cardID: 25
+    cardType: 3
+  - colorID: 8
+    colorType: 128
+    colorValue: {r: 0, g: 0, b: 0, a: 1}
+    material: {fileID: 2100000, guid: ee97c1a8931101f4a9efd7d7bf21a3e8, type: 2}
+    surfaceSpr: {fileID: 21300000, guid: e5f082f0f2af45a42a28655d71045ac3, type: 3}
+    cardID: 26
+    cardType: 3
+  - colorID: 8
+    colorType: 128
+    colorValue: {r: 0, g: 0, b: 0, a: 1}
+    material: {fileID: 2100000, guid: ee97c1a8931101f4a9efd7d7bf21a3e8, type: 2}
+    surfaceSpr: {fileID: 21300000, guid: 3f2f08b204b8ba34bae7fdb53428c294, type: 3}
+    cardID: 27
+    cardType: 3
+  - colorID: 8
+    colorType: 128
+    colorValue: {r: 0, g: 0, b: 0, a: 1}
+    material: {fileID: 2100000, guid: ee97c1a8931101f4a9efd7d7bf21a3e8, type: 2}
+    surfaceSpr: {fileID: 21300000, guid: cecf53c188363ca439ee268efd4a5490, type: 3}
+    cardID: 28
+    cardType: 3
+  - colorID: 8
+    colorType: 128
+    colorValue: {r: 0, g: 0, b: 0, a: 1}
+    material: {fileID: 2100000, guid: ee97c1a8931101f4a9efd7d7bf21a3e8, type: 2}
+    surfaceSpr: {fileID: 21300000, guid: 07958beab4ba993489d471fe917490c7, type: 3}
+    cardID: 29
+    cardType: 3
+  - colorID: 8
+    colorType: 128
+    colorValue: {r: 0, g: 0, b: 0, a: 1}
+    material: {fileID: 2100000, guid: ee97c1a8931101f4a9efd7d7bf21a3e8, type: 2}
+    surfaceSpr: {fileID: 21300000, guid: 9c561ab70d5bcb34296ff4e6e762854c, type: 3}
+    cardID: 31
+    cardType: 4
+  - colorID: 8
+    colorType: 128
+    colorValue: {r: 0, g: 0, b: 0, a: 1}
+    material: {fileID: 2100000, guid: ee97c1a8931101f4a9efd7d7bf21a3e8, type: 2}
+    surfaceSpr: {fileID: 21300000, guid: c770a6422c0b47a4dbb0d76d47fd7119, type: 3}
+    cardID: 32
+    cardType: 4
+  - colorID: 8
+    colorType: 128
+    colorValue: {r: 0, g: 0, b: 0, a: 1}
+    material: {fileID: 2100000, guid: ee97c1a8931101f4a9efd7d7bf21a3e8, type: 2}
+    surfaceSpr: {fileID: 21300000, guid: 157de4bc6f0e8764891b9f5d45718398, type: 3}
+    cardID: 33
+    cardType: 4
+  - colorID: 8
+    colorType: 128
+    colorValue: {r: 0, g: 0, b: 0, a: 1}
+    material: {fileID: 2100000, guid: ee97c1a8931101f4a9efd7d7bf21a3e8, type: 2}
+    surfaceSpr: {fileID: 21300000, guid: 1fe465b8017cf564e8564f434ef41095, type: 3}
+    cardID: 34
+    cardType: 4
+  - colorID: 8
+    colorType: 128
+    colorValue: {r: 0, g: 0, b: 0, a: 1}
+    material: {fileID: 2100000, guid: ee97c1a8931101f4a9efd7d7bf21a3e8, type: 2}
+    surfaceSpr: {fileID: 21300000, guid: 44b43e73a6dbe304b9c7187c59d4a184, type: 3}
+    cardID: 41
+    cardType: 5
+  - colorID: 8
+    colorType: 128
+    colorValue: {r: 0, g: 0, b: 0, a: 1}
+    material: {fileID: 2100000, guid: ee97c1a8931101f4a9efd7d7bf21a3e8, type: 2}
+    surfaceSpr: {fileID: 21300000, guid: c4c0721fe8861ad47bd518acf34fb7db, type: 3}
+    cardID: 42
+    cardType: 5
+  - colorID: 8
+    colorType: 128
+    colorValue: {r: 0, g: 0, b: 0, a: 1}
+    material: {fileID: 2100000, guid: ee97c1a8931101f4a9efd7d7bf21a3e8, type: 2}
+    surfaceSpr: {fileID: 21300000, guid: ab39caf135b510c498c9a9a7b6b6ba3d, type: 3}
+    cardID: 43
+    cardType: 5

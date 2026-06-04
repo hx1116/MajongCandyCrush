@@ -23,6 +23,7 @@ namespace Game.Hotfix
 
             m_StartGame = false;
             GameEntry.UI.OpenUIForm(UIFormId.MenuForm, this);
+            Log.Error("进入菜单流程");
         }
 
         protected override void OnLeave(IFsm<IProcedureManager> procedureOwner, bool isShutdown)

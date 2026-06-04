@@ -40,7 +40,10 @@ namespace Game.Hotfix
         // ======================= 按钮点击事件 =======================
         public void OnCloseButtonClick()
         {
-            Close();
+            Log.Info("关闭界面");
+
+            Game.GameEntry.UI.CloseUIForm(this);
+
         }
 
         public void OnGetRewardButtonClick()

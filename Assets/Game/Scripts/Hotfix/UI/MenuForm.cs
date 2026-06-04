@@ -56,7 +56,13 @@ namespace Game.Hotfix
 
             m_QuitButton.SetActive(Application.platform != RuntimePlatform.IPhonePlayer);
         }
+        public void ShowDaily()
+        {
 
+
+            Game.GameEntry.UI.OpenUIForm(UIFormId.DailyForm, this);
+
+        }
         protected override void OnClose(bool isShutdown, object userData)
         {
             m_ProcedureMenu = null;

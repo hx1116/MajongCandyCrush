@@ -33,7 +33,7 @@ public class UIManager : MonoBehaviour
 
     public PopupQuestGiftReward questGiftReward; // 任务奖励弹窗
 
-    public PopupDaily dailyPopup; // 每日奖励弹窗
+    // public PopupDaily dailyPopup; // 每日奖励弹窗
 
     public LuckyWheelView luckyWheelView; // 幸运转盘界面
 

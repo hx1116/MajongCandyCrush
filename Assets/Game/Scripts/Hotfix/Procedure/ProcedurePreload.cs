@@ -67,8 +67,8 @@ namespace Game.Hotfix
                     return;
                 }
             }
-
-            procedureOwner.SetData<VarInt32>("NextSceneId", GameEntry.Config.GetInt("Scene.Menu"));
+            //设置下一个场景，切过去
+            procedureOwner.SetData<VarInt32>("NextSceneId", GameEntry.Config.GetInt("Scene.Game"));
             ChangeState<ProcedureChangeScene>(procedureOwner);
         }
 

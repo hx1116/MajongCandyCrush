@@ -2,7 +2,9 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.UI;
-
+using GameFramework;
+using UnityGameFramework.Runtime;
+using Game.Hotfix;
 public class HomeView : BaseView
 {
     public Text currentLevelTxt;
@@ -76,8 +78,9 @@ public class HomeView : BaseView
     {
 
         AudioManager.instance.clickSound.Play();
-        GameManager.instance.uiManager.dailyPopup.InitView();
-        GameManager.instance.uiManager.dailyPopup.ShowView();
+        // GameManager.instance.uiManager.dailyPopup.InitView();
+        // GameManager.instance.uiManager.dailyPopup.ShowView();
+        Game.GameEntry.UI.OpenUIForm(UIFormId.DailyForm, this);
 
     }
 

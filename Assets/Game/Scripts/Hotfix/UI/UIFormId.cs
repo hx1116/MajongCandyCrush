@@ -33,5 +33,7 @@ namespace Game.Hotfix
         /// 关于。
         /// </summary>
         AboutForm = 102,
+
+        DailyForm = 103
     }
 }
